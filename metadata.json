@@ -1,0 +1,6 @@
+{
+  "name": "DizitalZone",
+  "description": "DizitalZone — Curated 4K & HD cinema library, digital releases, and live admin-managed download portal. All Rights Reserved.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
